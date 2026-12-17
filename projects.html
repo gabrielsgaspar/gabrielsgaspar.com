@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Gabriel S. Gaspar</title>
+  <meta property="og:title" content="Projects · Gabriel S. Gaspar">
+  <meta property="og:image" content="https://www.gabrielsgaspar.com/assets/og.png">
+  <meta property="og:url" content="https://www.gabrielsgaspar.com/projects.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js"></script>
+  <style>
+    .folio { list-style: none; margin: 0; padding: 0; }
+    .folio > li { display: grid; gap: 28px; padding: 56px 0; border-top: 1px solid var(--rule); }
+    .folio > li:first-child { border-top: 0; }
+    @media (min-width: 900px) { .folio > li { grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: center; } .folio > li:nth-child(even) .viz { order: -1; } }
+    .folio h2 { font-weight: 400; font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.1; margin: 8px 0 12px; }
+    .folio p { margin: 0; color: var(--ink-2); max-width: 52ch; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+    .tags { gap: 0; font-size: .95rem; color: var(--ink-3); font-style: italic; }
+    .tags span + span::before { content: ", "; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    .btns a { font-family: var(--mono); font-size: .75rem; text-decoration: none; border: 1px solid var(--ink); border-radius: 6px; padding: 7px 12px; }
+    .btns a.primary { background: var(--ink); color: var(--paper); }
+    .btns a:hover { border-color: var(--accent); color: var(--accent); }
+    .btns a.primary:hover { background: var(--accent); color: var(--paper); }
+    .viz { background: var(--paper-2); border-radius: 3px; padding: 18px; }
+    .viz svg { width: 100%; height: auto; display: block; }
+    .mood-ctrl { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+    .mood-ctrl select { font-family: var(--mono); font-size: .75rem; background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: 6px; padding: 6px 8px; }
+    .seg { display: flex; flex-wrap: wrap; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+    .seg button { font-family: var(--mono); font-size: .7rem; background: none; border: 0; border-left: 1px solid var(--rule); color: var(--ink-2); padding: 6px 9px; cursor: pointer; }
+    .seg button:first-child { border-left: 0; }
+    .seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+    .mood-legend { display: flex; gap: 16px; font-family: var(--mono); font-size: .68rem; color: var(--ink-2); margin-bottom: 4px; min-height: 1em; }
+    .mood-legend i { display: inline-block; width: 16px; height: 0; border-top: 2px solid var(--accent); vertical-align: middle; margin-right: 6px; }
+    .mood-legend i.ref { border-top: 2px dashed var(--ink-3); }
+    .mood-plot { position: relative; }
+    .mood-plot svg { touch-action: pan-y; }
+    .tip { position: absolute; pointer-events: none; background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; padding: 6px 9px; font-family: var(--mono); font-size: .7rem; color: var(--ink); box-shadow: 0 4px 14px rgba(0,0,0,.12); white-space: nowrap; transform: translate(-50%, -110%); }
+    .tip .m { color: var(--ink-3); }
+    .mood-table summary { font-family: var(--mono); font-size: .68rem; color: var(--ink-3); cursor: pointer; margin-top: 10px; }
+    .mood-table table { width: 100%; border-collapse: collapse; font-family: var(--mono); font-size: .72rem; margin-top: 8px; }
+    .mood-table th, .mood-table td { text-align: left; padding: 4px 6px; border-top: 1px solid var(--rule); font-weight: 400; }
+    .viz .cap { font-family: var(--mono); font-size: .68rem; color: var(--ink-3); margin-top: 10px; display: flex; justify-content: space-between; gap: 10px; }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html">Gabriel S. Gaspar</a>
+      <ul>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <button class="theme-btn" type="button" aria-label="Toggle dark mode"><svg class="i sun" aria-hidden="true"><use href="assets/icons.svg#sun"/></svg><svg class="i moon" aria-hidden="true"><use href="assets/icons.svg#moon"/></svg></button>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <div class="wrap two-col">
+      <span class="label">Projects</span>
+      <div>
+        <h1>Side projects</h1>
+        <p class="prose" data-unfinished><span class="ph">[One or two sentences: things built outside the papers, for fun or because the data was too good to ignore.]</span></p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <ol class="folio">
+      <li id="charts">
+        <div>
+          <span class="label">A data pipeline that updates every week</span>
+          <h2>Charts of the World</h2>
+          <p data-unfinished><span class="ph">[Every week a scheduled job pulls the top songs in N countries, tags them by topic and scores them on a set of dimensions, the same pipeline as the Songs research. Pick a country and a dimension to see how its charts have moved.]</span></p>
+          <div class="tags"><span>python</span><span>spotify api</span><span>github actions</span><span>llm scoring</span></div>
+          <div class="btns"><a class="primary" href="#">Open the live site ↗</a><a href="#">GitHub</a></div>
+        </div>
+        <div class="viz mood">
+          <div class="mood-ctrl">
+            <label class="sr" for="mood-region">Region</label>
+            <select id="mood-region">
+              <option>World</option><option selected>Brazil</option><option>United Kingdom</option><option>United States</option>
+              <option>Nigeria</option><option>India</option><option>Mexico</option><option>South Korea</option><option>Japan</option>
+            </select>
+            <div class="seg" role="group" aria-label="Dimension">
+              <button type="button" aria-pressed="true">Mood</button><button type="button" aria-pressed="false">Love</button><button type="button" aria-pressed="false">Nostalgia</button><button type="button" aria-pressed="false">Politics</button><button type="button" aria-pressed="false">Party</button>
+            </div>
+          </div>
+          <div class="mood-legend" aria-hidden="true"></div>
+          <div class="mood-plot"><svg id="mood-svg" viewBox="0 0 440 230" role="img" aria-label="Weekly score of the top 50 songs"></svg><div class="tip" hidden></div></div>
+          <div class="cap"><span>weekly top-50 score, 0–100; the dimensions are placeholders</span><span>preview with dummy data</span></div>
+          <details class="mood-table"><summary>Last 8 weeks as a table</summary><table></table></details>
+        </div>
+      </li>
+      <li id="players" data-unfinished>
+        <div>
+          <span class="label">A tracker, updated weekly</span>
+          <h2>Brazilians Abroad</h2>
+          <p><span class="ph">[Where every Brazilian professional footballer is playing this season: leagues, minutes, goals and transfers, on a map and a leaderboard.]</span></p>
+          <div class="tags"><span>scraping</span><span>r</span><span>maps</span></div>
+          <div class="btns"><a class="primary" href="#">Open the tracker ↗</a><a href="#">GitHub</a></div>
+        </div>
+        <div class="viz">
+          <svg data-viz="bars" role="img" aria-label="Placeholder bar chart of Brazilian players by league"></svg>
+          <div class="cap"><span>players by league</span><span>dummy data</span></div>
+        </div>
+      </li>
+      <li data-unfinished>
+        <div>
+          <span class="label">Open-source tool</span>
+          <h2><span class="ph">[An LLM / text-as-data tool]</span></h2>
+          <p><span class="ph">[E.g. a small package that classifies political text with language models and validates the results against hand-coded labels.]</span></p>
+          <div class="tags"><span>python</span><span>llms</span><span>nlp</span></div>
+          <div class="btns"><a class="primary" href="#">GitHub</a><a href="#">Docs</a></div>
+        </div>
+        <div class="viz">
+          <svg data-viz="line" role="img" aria-label="Placeholder accuracy curve"></svg>
+          <div class="cap"><span>agreement with human coders</span><span>dummy data</span></div>
+        </div>
+      </li>
+      <li>
+        <div>
+          <span class="label">Meta</span>
+          <h2>This website</h2>
+          <p>The loading bar is a regression discontinuity, and a capybara answers questions. The home page background is a field of data points that make way for your cursor. <span class="ph">[One more line.]</span></p>
+          <div class="tags"><span>html</span><span>canvas</span><span>no framework</span></div>
+          <div class="btns"><a class="primary" href="https://github.com/gabrielsgaspar">GitHub</a></div>
+        </div>
+        <div class="viz">
+          <svg data-viz="rd" role="img" aria-label="Regression discontinuity sketch"></svg>
+          <div class="cap"><span>τ̂ &gt; 0</span><span>the loading bar</span></div>
+        </div>
+      </li>
+    </ol>
+  </main>
+
+  <footer class="foot"><div class="wrap">© 2026 Gabriel S. Gaspar</div></footer>
+
+  <script>
+    // Placeholder visuals only; each will read its project's real output later.
+    document.querySelectorAll("svg[data-viz]").forEach((svg) => {
+      const kind = svg.dataset.viz;
+      svg.setAttribute("viewBox", "0 0 420 220");
+      let s = "";
+      if (kind === "bars") {
+        const L = [["Portugal", 78], ["Japan", 52], ["Saudi Arabia", 41], ["England", 33], ["Spain", 30], ["Italy", 27], ["USA", 22]];
+        L.forEach(([n, v], i) => {
+          s += `<text x="0" y="${i * 30 + 20}" font-family="Geist Mono" font-size="11" fill="var(--ink-3)">${n}</text>`;
+          s += `<rect x="110" y="${i * 30 + 8}" width="${v * 3.6}" height="16" rx="2" fill="var(--accent)" opacity="${1 - i * 0.09}"/>`;
+          s += `<text x="${116 + v * 3.6}" y="${i * 30 + 20}" font-family="Geist Mono" font-size="10" fill="var(--ink-3)">${v}</text>`;
+        });
+      } else if (kind === "line") {
+        let d = "M20 190";
+        for (let x = 20; x <= 400; x += 10) d += ` L${x} ${190 - 150 * (1 - Math.exp(-(x - 20) / 90)) + Math.sin(x / 7) * 4}`;
+        s = `<line x1="20" y1="40" x2="400" y2="40" stroke="var(--rule)" stroke-dasharray="4 4"/><path d="${d}" fill="none" stroke="var(--accent)" stroke-width="2"/><line x1="20" y1="200" x2="400" y2="200" stroke="var(--rule)"/>`;
+      } else {
+        for (let i = 0; i < 60; i++) {
+          const x = 20 + i * 6.4, right = x > 210, y = 180 - x * 0.3 - (right ? 45 : 0) + ((i * 37) % 23) - 11;
+          s += `<circle cx="${x}" cy="${y}" r="3" fill="${right ? "var(--accent)" : "var(--ink-3)"}"/>`;
+        }
+        s += `<line x1="210" y1="10" x2="210" y2="210" stroke="var(--ink-3)" stroke-dasharray="3 4"/><line x1="20" y1="174" x2="210" y2="117" stroke="var(--ink-2)" stroke-width="2"/><line x1="210" y1="72" x2="400" y2="15" stroke="var(--accent)" stroke-width="2"/>`;
+      }
+      svg.innerHTML = s;
+    });
+
+    // Charts of the World: weekly score of each country's top 50 on one dimension.
+    // shortcut: seeded dummy series; swap gen() for a fetch of the cron job's JSON.
+    (function () {
+      const svg = document.getElementById("mood-svg"), tip = document.querySelector(".mood-plot .tip");
+      const sel = document.getElementById("mood-region"), seg = [...document.querySelectorAll(".seg button")];
+      const legend = document.querySelector(".mood-legend"), table = document.querySelector(".mood-table table");
+      const W = 440, H = 230, L = 30, Rm = 70, T = 12, B = 26, N = 52;
+      const END = new Date(2026, 10, 23);
+      const weeks = Array.from({ length: N }, (_, i) => new Date(END - (N - 1 - i) * 7 * 864e5));
+      const fmt = (d) => d.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+      function rng(str) { let h = 2166136261; for (const c of str) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return () => ((h = Math.imul(h ^ (h >>> 15), 2246822507) ^ Math.imul(h ^ (h >>> 13), 3266489909)) >>> 0) / 4294967296; }
+      function gen(region, dim) {
+        const r = rng(region + dim), base = 35 + r() * 30, amp = 5 + r() * 10, ph = r() * 6.28;
+        let walk = 0;
+        return weeks.map((_, i) => { walk += (r() - 0.5) * 4; walk *= 0.9; return Math.max(2, Math.min(98, base + amp * Math.sin((i / 52) * 6.283 + ph) + walk)); });
+      }
+      const X = (i) => L + (i / (N - 1)) * (W - L - Rm), Y = (v) => T + (1 - v / 100) * (H - T - B);
+      const path = (vs) => vs.map((v, i) => (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1)).join("");
+      let region = sel.value, dim = "Mood", series = [];
+
+      function render() {
+        series = [{ name: region, vs: gen(region, dim), main: true }];
+        if (region !== "World") series.push({ name: "World", vs: gen("World", dim), main: false });
+        let s = "";
+        for (const g of [25, 50, 75]) s += `<line x1="${L}" x2="${W - Rm}" y1="${Y(g)}" y2="${Y(g)}" stroke="var(--rule)"/><text x="${L - 6}" y="${Y(g) + 3}" text-anchor="end" font-family="Geist Mono" font-size="9" fill="var(--ink-3)">${g}</text>`;
+        s += `<line x1="${L}" x2="${W - Rm}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--ink-3)"/>`;
+        weeks.forEach((d, i) => { if (i % 13 === 0 || i === N - 1) s += `<text x="${X(i)}" y="${H - 8}" text-anchor="${i === N - 1 ? "end" : "middle"}" font-family="Geist Mono" font-size="9" fill="var(--ink-3)">${fmt(d)}</text>`; });
+        for (const se of [...series].reverse()) {
+          s += `<path d="${path(se.vs)}" fill="none" stroke="${se.main ? "var(--accent)" : "var(--ink-3)"}" stroke-width="${se.main ? 2 : 1.5}" ${se.main ? "" : 'stroke-dasharray="4 3"'} stroke-linejoin="round"/>`;
+          const v = se.vs[N - 1];
+          s += `<text x="${X(N - 1) + 6}" y="${Y(v) + 3}" font-family="Geist Mono" font-size="9" fill="var(--ink-2)">${se.name.length > 11 ? se.name.slice(0, 10) + "…" : se.name}</text>`;
+        }
+        s += `<g class="hover" visibility="hidden"><line y1="${T}" y2="${Y(0)}" stroke="var(--ink-3)"/>${series.map((se) => `<circle r="4" fill="${se.main ? "var(--accent)" : "var(--ink-3)"}" stroke="var(--paper-2)" stroke-width="2"/>`).join("")}</g>`;
+        s += `<rect x="${L}" y="0" width="${W - L - Rm}" height="${H}" fill="transparent" class="hit"/>`;
+        svg.innerHTML = s;
+        legend.innerHTML = series.map((se) => `<span><i class="${se.main ? "" : "ref"}"></i>${se.name}</span>`).join("");
+        table.innerHTML = `<tr><th>week</th>${series.map((se) => `<th>${se.name}</th>`).join("")}</tr>` +
+          weeks.slice(-8).map((d, k) => `<tr><td>${fmt(d)}</td>${series.map((se) => `<td>${se.vs[N - 8 + k].toFixed(0)}</td>`).join("")}</tr>`).join("");
+        const hit = svg.querySelector(".hit"), g = svg.querySelector(".hover");
+        function move(e) {
+          const r = svg.getBoundingClientRect(), sx = ((e.clientX - r.left) / r.width) * W;
+          const i = Math.max(0, Math.min(N - 1, Math.round(((sx - L) / (W - L - Rm)) * (N - 1))));
+          g.setAttribute("visibility", "visible");
+          g.querySelector("line").setAttribute("x1", X(i)); g.querySelector("line").setAttribute("x2", X(i));
+          g.querySelectorAll("circle").forEach((c, k) => { c.setAttribute("cx", X(i)); c.setAttribute("cy", Y(series[k].vs[i])); });
+          tip.hidden = false;
+          tip.innerHTML = `<span class="m">week of ${fmt(weeks[i])} · ${dim}</span><br>` + series.map((se) => `${se.name}: ${se.vs[i].toFixed(0)}`).join("<br>");
+          tip.style.left = (X(i) / W) * r.width + "px"; tip.style.top = (Y(series[0].vs[i]) / H) * r.height + "px";
+        }
+        hit.addEventListener("pointermove", move); hit.addEventListener("pointerdown", move);
+        hit.addEventListener("pointerleave", () => { g.setAttribute("visibility", "hidden"); tip.hidden = true; });
+      }
+      sel.addEventListener("change", () => { region = sel.value; render(); });
+      seg.forEach((b) => b.addEventListener("click", () => { seg.forEach((x) => x.setAttribute("aria-pressed", x === b)); dim = b.textContent; render(); }));
+      render();
+    })();
+  </script>
+</body>
+</html>

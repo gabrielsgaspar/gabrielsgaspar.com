@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · Gabriel S. Gaspar</title>
+  <meta property="og:title" content="About · Gabriel S. Gaspar">
+  <meta property="og:image" content="https://www.gabrielsgaspar.com/assets/og.png">
+  <meta property="og:url" content="https://www.gabrielsgaspar.com/about.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js"></script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html">Gabriel S. Gaspar</a>
+      <ul>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+      </ul>
+      <button class="theme-btn" type="button" aria-label="Toggle dark mode"><svg class="i sun" aria-hidden="true"><use href="assets/icons.svg#sun"/></svg><svg class="i moon" aria-hidden="true"><use href="assets/icons.svg#moon"/></svg></button>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <div class="wrap two-col">
+      <span class="label">About</span>
+      <div>
+        <h1>A life in eight bits</h1>
+        <div class="prose"><p data-unfinished><span class="ph">[A short, personal paragraph in the first person. The game below tells the route, so this can be about what keeps you curious.]</span></p></div>
+        <div class="links"><span class="off">cv (pdf)</span><a href="https://github.com/gabrielsgaspar">github</a><a href="https://www.linkedin.com/in/gabrielsgaspar/">linkedin</a></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="block">
+      <div class="wrap">
+        <div class="game">
+          <canvas aria-label="Side-scrolling game: walk from São Luís to Brasília, Washington, London and Synthesis Partners. Use the arrow keys and space, or the buttons below."></canvas>
+          <div class="hud">
+            <span>Arrow keys to walk, space to jump, or use the buttons</span>
+            <span class="score">data points collected: 0</span>
+            <span class="pads"><button type="button" data-k="left" aria-label="Walk left">◀</button><button type="button" data-k="jump" aria-label="Jump">▲</button><button type="button" data-k="right" aria-label="Walk right">▶</button></span>
+          </div>
+        </div>
+        <div class="stop-card" aria-live="polite"></div>
+        <details style="margin-top:24px">
+          <summary class="label" style="cursor:pointer">Prefer text? Read more</summary>
+          <div class="prose" style="margin-top:20px">
+            <p data-unfinished><span class="ph">[Paragraph 1: who I am. Growing up in São Luís, Maranhão; what pulled me from international relations towards economics, and then towards data and machine learning.]</span></p>
+            <p data-unfinished><span class="ph">[Paragraph 2: what I do now and what I care about. The PhD research on politics and culture, data science at Synthesis Partners, and the questions that connect them.]</span></p>
+          </div>
+          <ol class="timeline" style="margin-top:28px">
+            <li><span class="yrs ph">[years]</span><div class="place">São Luís, Maranhão</div><p>Grew up here.</p></li>
+            <li><span class="yrs ph">[years]</span><div class="place">Brasília</div><p>BA in International Relations, Catholic University of Brasília.</p></li>
+            <li><span class="yrs ph">[years]</span><div class="place">Washington, DC</div><p>MSc in Foreign Service, Georgetown University; then the World Bank.</p></li>
+            <li><span class="yrs ph">[years]</span><div class="place">London</div><p>MSc in Economics, LSE.</p></li>
+            <li><span class="yrs ph">[years]</span><div class="place">Sciences Po, remotely</div><p>Data scientist, during COVID.</p></li>
+            <li><span class="yrs ph">[years]</span><div class="place">London</div><p>PhD in Economics, London Business School.</p></li>
+            <li><span class="yrs ph">[year]–now</span><div class="place">Synthesis Partners</div><p>Data science. <span class="ph">[One line.]</span></p></li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap two-col">
+        <span class="label">Teaching</span>
+        <ul class="ledger">
+          <li><span class="k">2022–24</span><span>Econometrics I (PhD Economics &amp; Finance), London Business School. Teaching assistant.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" style="border-bottom:0">
+      <div class="wrap two-col">
+        <span class="label">Contact</span>
+        <div class="prose"><p>gsimoesgaspar [at] london [dot] edu</p><p data-unfinished><span class="ph">[Optional: "Happy to chat about X, Y. Students from Brazil interested in an econ PhD, write to me."]</span></p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot"><div class="wrap">© 2026 Gabriel S. Gaspar</div></footer>
+  <script src="assets/game.js"></script>
+</body>
+</html>
