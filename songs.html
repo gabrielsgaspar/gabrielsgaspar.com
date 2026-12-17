@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What the world sings about · Gabriel S. Gaspar</title>
+  <meta name="description" content="An interactive map of five million songs from 212 countries, scored on 38 topics, with samples of songs from each country.">
+  <meta property="og:title" content="What the world sings about">
+  <meta property="og:description" content="Five million songs from 212 countries, scored on 38 topics. Pick a topic, then sample a country's songs.">
+  <meta property="og:image" content="https://www.gabrielsgaspar.com/assets/og.png">
+  <meta property="og:url" content="https://www.gabrielsgaspar.com/songs.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/atlas.css">
+  <script src="assets/site.js"></script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html">Gabriel S. Gaspar</a>
+      <ul>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <button class="theme-btn" type="button" aria-label="Toggle dark mode"><svg class="i sun" aria-hidden="true"><use href="assets/icons.svg#sun"/></svg><svg class="i moon" aria-hidden="true"><use href="assets/icons.svg#moon"/></svg></button>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <div class="wrap two-col">
+      <a class="label" href="projects.html">Projects</a>
+      <div>
+        <h1>What the world sings about</h1>
+        <p class="prose"><span data-stat="songs">Millions of</span> songs from <span data-stat="countries">over 200</span> countries, each scored from 0 to 100 on 38 topics. Pick a topic to see where it's sung about most, then pick a country to sample its songs.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap atlas">
+    <div class="atlas-bar">
+      <div class="pick">
+        <label for="topic">Show</label>
+        <select id="topic"><option value="">Number of songs</option></select>
+      </div>
+      <div class="legend" id="legend" aria-hidden="true"></div>
+    </div>
+    <p class="topic-def" id="topic-def"></p>
+
+    <div class="atlas-grid">
+      <figure class="mapbox">
+        <svg id="map" role="img" aria-label="World map of the selected measure by country. The table below lists every country."></svg>
+        <div class="tip" id="tip" hidden></div>
+      </figure>
+      <aside class="panel" id="panel" aria-live="polite">
+        <p class="hint">Loading the data…</p>
+      </aside>
+    </div>
+
+    <details class="all">
+      <summary>All countries as a table</summary>
+      <label class="sr" for="filter">Find a country</label>
+      <input type="search" id="filter" placeholder="Find a country" autocomplete="off">
+      <div class="table-wrap">
+        <table id="table">
+          <thead><tr><th scope="col">Country</th><th scope="col" class="num">Songs</th><th scope="col" class="num" id="th-value">Average</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </details>
+
+    <section class="how">
+      <h2>How to read it</h2>
+      <div class="prose">
+        <p>Each song's lyrics are scored from 0 to 100 on each of 38 topics, grouped in seven families. A country's average is the mean score of its scored songs, shown only for countries with at least <span data-stat="min">100</span> of them. On a topic, the map splits those countries into six groups of equal size, from lowest to highest average. Small countries and states that no longer exist aren't on the map, but they're in the table.</p>
+        <p>The song samples hold up to <span data-stat="sample">50</span> songs per country, topic and score range. They're drawn at random with a fixed seed, spread evenly across decades, with at most two songs per artist. The four score ranges are above 75, 40 to 60, 20 to 30 and below 20. Lyrics aren't shown; the play link searches for the song on YouTube.</p>
+        <p class="src">Data: the <a href="research.html#songs">Songs project</a>, release <span data-stat="release">–</span>. Country outlines: Natural Earth.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot"><div class="wrap">© 2026 Gabriel S. Gaspar</div></footer>
+  <script src="assets/atlas.js"></script>
+</body>
+</html>

@@ -47,6 +47,10 @@
     .mood-table summary { font-family: var(--mono); font-size: .68rem; color: var(--ink-3); cursor: pointer; margin-top: 10px; }
     .mood-table table { width: 100%; border-collapse: collapse; font-family: var(--mono); font-size: .72rem; margin-top: 8px; }
     .mood-table th, .mood-table td { text-align: left; padding: 4px 6px; border-top: 1px solid var(--rule); font-weight: 400; }
+    .viz.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 28px 18px; transition: background .2s; }
+    .viz.stats:hover { background: var(--accent-soft); }
+    .stat { display: flex; flex-direction: column; gap: 4px; font-size: .875rem; color: var(--ink-2); }
+    .stat b { font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 600; letter-spacing: -.04em; color: var(--ink); }
     .viz .cap { font-family: var(--mono); font-size: .68rem; color: var(--ink-3); margin-top: 10px; display: flex; justify-content: space-between; gap: 10px; }
   </style>
 </head>
@@ -75,6 +79,20 @@
 
   <main class="wrap">
     <ol class="folio">
+      <li id="songs-atlas">
+        <div>
+          <span class="label">An interactive map of the Songs research</span>
+          <h2>What the world sings about</h2>
+          <p>Over five million songs from more than 200 countries, each scored on 38 topics. Pick a topic to see where it's sung about most, then sample a country's songs by score.</p>
+          <div class="tags"><span>python</span><span>duckdb</span><span>svg</span><span>no framework</span></div>
+          <div class="btns"><a class="primary" href="songs.html">Open the atlas</a></div>
+        </div>
+        <a class="viz stats" href="songs.html" aria-label="Open the atlas">
+          <span class="stat"><b>5.1M</b>songs</span>
+          <span class="stat"><b>212</b>countries</span>
+          <span class="stat"><b>38</b>topics</span>
+        </a>
+      </li>
       <li id="charts">
         <div>
           <span class="label">A data pipeline that updates every week</span>
