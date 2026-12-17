@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research · Gabriel S. Gaspar</title>
+  <meta property="og:title" content="Research · Gabriel S. Gaspar">
+  <meta property="og:image" content="https://www.gabrielsgaspar.com/assets/og.png">
+  <meta property="og:url" content="https://www.gabrielsgaspar.com/research.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js"></script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html">Gabriel S. Gaspar</a>
+      <ul>
+        <li><a href="research.html" aria-current="page">Research</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <button class="theme-btn" type="button" aria-label="Toggle dark mode"><svg class="i sun" aria-hidden="true"><use href="assets/icons.svg#sun"/></svg><svg class="i moon" aria-hidden="true"><use href="assets/icons.svg#moon"/></svg></button>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <div class="wrap two-col">
+      <span class="label">Research</span>
+      <div>
+        <h1>Academic research</h1>
+        <p class="prose" data-unfinished><span class="ph">[Two or three sentences on the through-line of the research agenda.]</span></p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="tabs" role="tablist" aria-label="Research by stage">
+      <button data-unfinished role="tab" id="t-pubs" aria-controls="p-pubs" aria-selected="false" tabindex="-1">Publications<span class="n">0</span></button>
+      <button role="tab" id="t-wp" aria-controls="p-wp" aria-selected="true">Working papers<span class="n">1</span></button>
+      <button role="tab" id="t-wip" aria-controls="p-wip" aria-selected="false" tabindex="-1">Work in progress<span class="n">3</span></button>
+    </div>
+
+    <div data-unfinished role="tabpanel" id="p-pubs" aria-labelledby="t-pubs" hidden>
+      <p class="empty"><span class="ph">[Forthcoming. The first publication will appear here, in the same format as the working papers.]</span></p>
+    </div>
+
+    <div role="tabpanel" id="p-wp" aria-labelledby="t-wp">
+    <article class="paper" id="biometric">
+      <div>
+        <span class="status">Working paper</span>
+        <h2>In Technology We Trust: The Case of Biometric Registration in Brazil</h2>
+        <p class="who">Solo paper</p>
+        <p class="prose" data-unfinished><span class="ph">[Plain-language pitch in about 60 words. Why should anyone care how a country registers its voters?]</span></p>
+        <div class="audio" data-unfinished><button type="button" disabled aria-label="Play audio summary (coming soon)">▶</button><svg class="wave" aria-hidden="true"></svg><span class="t">2:00 · coming soon</span></div>
+        <details class="abs"><summary>Abstract</summary><p>Voter registration systems are fundamental to the functioning and perceived legitimacy of democratic institutions. In recent years, biometric voter registration (BVR) has been adopted across many countries as a technological solution to improve the accuracy and transparency of electoral rolls. This paper examines the political and institutional consequences of the introduction of BVR in Brazil…</p></details>
+        <div class="links"><button type="button" data-cite><svg class="i" aria-hidden="true"><use href="assets/icons.svg#copy"/></svg>Cite</button><span class="off">pdf</span><span class="off">slides</span><span class="off">code</span></div>
+        <template class="bib">@unpublished{gaspar_biometric,
+  author = {Gaspar, Gabriel S.},
+  title  = {In Technology We Trust: The Case of Biometric Registration in Brazil},
+  note   = {Working paper}
+}</template>
+      </div>
+      <div class="play" data-play="fingerprint">
+        <div class="head"><span class="label">Register to vote</span></div>
+        <canvas height="260" aria-label="Fingerprint scanner: press and hold to register"></canvas>
+        <div class="ctrl"><span>Press and hold the scanner.</span><span class="readout mono">0%</span></div>
+      </div>
+    </article>
+    </div>
+
+    <div role="tabpanel" id="p-wip" aria-labelledby="t-wip" hidden>
+    <article class="paper" id="forest">
+      <div>
+        <span class="status">Work in progress, data work completed</span>
+        <h2>Conservation Through Representation: Indigenous Politicians and Forest Protection in the Brazilian Amazon</h2>
+        <p class="who">with Guy Pincus</p>
+        <p class="prose" data-unfinished><span class="ph">[Plain-language pitch. The interactive explains why close elections act like coin flips, without giving away results.]</span></p>
+        <div class="audio" data-unfinished><button type="button" disabled aria-label="Play audio summary (coming soon)">▶</button><svg class="wave" aria-hidden="true"></svg><span class="t">2:00 · coming soon</span></div>
+        <details class="abs"><summary>Abstract</summary><p>Indigenous populations in the Americas, while comprising a minority, exert significant control over extensive demarcated territories. In Brazil, indigenous communities govern approximately 15% of the national territory and nearly 25% of the Amazon rainforest…</p></details>
+        <div class="links"><span class="off">pdf</span><span class="off">slides</span><span class="off">code</span></div>
+      </div>
+      <div class="play" data-play="elections">
+        <div class="head"><span class="label">Hold elections</span></div>
+        <canvas height="240" aria-label="Histogram of simulated election margins"></canvas>
+        <div class="ctrl"><button type="button" data-n="1">Hold 1 election</button><button type="button" data-n="100">Hold 100</button><span class="readout mono">0 races</span></div>
+      </div>
+    </article>
+
+    <article class="paper" id="candidate">
+      <div>
+        <span class="status">Work in progress, funding secured</span>
+        <h2>Candidate Identity and Beliefs About Political Parties</h2>
+        <p class="who">with Ashley Perry</p>
+        <p class="prose" data-unfinished><span class="ph">[Plain-language pitch. The game asks visitors to make the same snap judgement voters make.]</span></p>
+        <div class="audio" data-unfinished><button type="button" disabled aria-label="Play audio summary (coming soon)">▶</button><svg class="wave" aria-hidden="true"></svg><span class="t">2:00 · coming soon</span></div>
+        <details class="abs" data-unfinished><summary>Abstract</summary><p><span class="ph">[Abstract coming soon.]</span></p></details>
+        <div class="links"><span class="off">pdf</span><span class="off">slides</span><span class="off">code</span></div>
+      </div>
+      <div class="play" data-play="placement">
+        <div class="head"><span class="label">Place the candidate</span></div>
+        <p data-unfinished style="margin:0 0 10px;font-size:1rem"><span class="ph">[Candidate card: occupation, age, state, a one-line bio. No party shown.]</span></p>
+        <canvas height="170" aria-label="Where other visitors placed this candidate"></canvas>
+        <div class="ctrl"><span>left</span><input type="range" min="0" max="100" value="50" aria-label="Your left–right placement"><span>right</span><button type="button">Place</button></div>
+      </div>
+    </article>
+
+    <article class="paper" id="songs">
+      <div>
+        <span class="status">Work in progress, collecting data</span>
+        <h2>Songs</h2>
+        <p class="who">with Stelios Michalopoulos &amp; Elias Papaioannou</p>
+        <p class="prose" data-unfinished><span class="ph">[Plain-language pitch: what songs can tell us about a society.]</span></p>
+        <div class="audio" data-unfinished><button type="button" disabled aria-label="Play audio summary (coming soon)">▶</button><svg class="wave" aria-hidden="true"></svg><span class="t">2:00 · coming soon</span></div>
+        <details class="abs" data-unfinished><summary>Abstract</summary><p><span class="ph">[Abstract coming soon.]</span></p></details>
+        <div class="links"><span class="off">pdf</span><span class="off">slides</span><span class="off">code</span></div>
+      </div>
+      <div class="play" data-play="vinyl">
+        <div class="head"><span class="label">Spin the record</span></div>
+        <canvas height="300" aria-label="A record you can spin by dragging"></canvas>
+        <div class="ctrl"><span>Drag to spin. Words fall off as it turns.</span><span class="readout mono">0 rpm</span></div>
+      </div>
+    </article>
+    </div>
+  </main>
+
+  <footer class="foot"><div class="wrap">© 2026 Gabriel S. Gaspar</div></footer>
+  <script src="assets/research.js"></script>
+</body>
+</html>
