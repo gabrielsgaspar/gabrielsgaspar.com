@@ -22,7 +22,7 @@ GitHub Pages serves the repo root from `main` at the custom domain in `CNAME`. `
 
 | Path | What lives there |
 |---|---|
-| `*.html` | One file per page: `index`, `research`, `projects`, `about`, plus `404.html` (root-relative paths, because Pages serves it at any depth) |
+| `*.html` | One file per page: `index`, `research`, `projects`, `about`, `songs` (the Songs atlas, under Projects), plus `404.html` (root-relative paths, because Pages serves it at any depth) |
 | `pages/` | Redirects from the first version's URLs. Don't add pages here |
 | `assets/site.css` | Design tokens (`:root`) and all shared styles |
 | `assets/site.js` | Loaded in `<head>` on every page: live/preview switch, theme, loading bar, home point field, copy and toast helpers, copy email, Capi the capybara, portrait |
